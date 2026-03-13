@@ -161,7 +161,7 @@ export default function Footer() {
         </div>
         <div className="mt-12 border-t border-white/10 pt-8 text-center">
           <p className="text-sm text-white/50">
-            &copy;2015 by Isaiah&apos;s Figtree
+            &copy;2026 Isaiah&apos;s Figtree. All rights reserved.
           </p>
         </div>
       </div>
